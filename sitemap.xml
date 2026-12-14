@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://campcool.tw/</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,12 +14,12 @@
     <image:image>
       <image:loc>https://campcool.tw/assets/juz400_product.webp</image:loc>
       <image:title>艾比酷 JUZ-400 露營冷氣</image:title>
-      <image:caption>艾比酷 JUZ-400 輕量移動冷氣，5100 BTU，免排水，適合 3-5 坪帳篷</image:caption>
+      <image:caption>艾比酷 JUZ-400 輕量移動冷氣，5100 BTU，免排水，適合 3×3（300×300cm）以下睡帳、1-4 人</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://campcool.tw/assets/sac688_product.jpg</image:loc>
       <image:title>山水 SAC688 露營冷氣</image:title>
-      <image:caption>山水 SAC688 強效移動冷氣，6300 BTU，適合 5-8 坪大帳篷</image:caption>
+      <image:caption>山水 SAC688 強效移動冷氣，6300 BTU，適合超過 3×3 的大帳、4 人以上</image:caption>
     </image:image>
   </url>
 
@@ -115,7 +115,7 @@
   <url><loc>https://campcool.tw/areas/new-taipei.html</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
 
   <!-- AI / GEO 可讀資料 -->
-  <url><loc>https://campcool.tw/llms.txt</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://campcool.tw/llms.txt</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://campcool.tw/pricing.md</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
   <url><loc>https://campcool.tw/services.md</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
   <url><loc>https://campcool.tw/areas.md</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
