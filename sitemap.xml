@@ -63,7 +63,7 @@
   <!-- 常見問題 FAQ 集中頁 -->
   <url>
     <loc>https://campcool.tw/faq.html</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -108,7 +108,7 @@
   <url><loc>https://campcool.tw/camping-ac-rental.html</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://campcool.tw/juz-400.html</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://campcool.tw/sac-688.html</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://campcool.tw/camping-fridge-rental.html</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.78</priority></url>
+  <url><loc>https://campcool.tw/camping-fridge-rental.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.78</priority></url>
   <url><loc>https://campcool.tw/camping-power-guide.html</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.82</priority></url>
 
   <!-- 新北保留獨立意圖頁；台北、新竹、台中的 /areas/ 舊網址已收斂到主地區頁 -->
