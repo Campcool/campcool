@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
 
+# /brands 為舊路徑噪音（站內無連結，API 在 workers.dev），擋掉避免 GSC 404 噪音
+Disallow: /brands
+
 User-agent: facebookexternalhit
 Allow: /
 
