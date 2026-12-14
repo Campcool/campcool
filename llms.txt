@@ -5,7 +5,7 @@
 網站：https://campcool.tw
 LINE：https://lin.ee/8maotVi
 Instagram：https://www.instagram.com/campcool2025
-最後更新：2026-10-25
+最後更新：2026-12-14
 
 ## 重點資訊
 
@@ -35,7 +35,7 @@ Instagram：https://www.instagram.com/campcool2025
 - 4x4 大帳或多人帳：建議 6300 BTU。
 - 客廳帳、天幕等開放空間：不建議使用移動冷氣，冷房效果有限。
 - 營區常見 110V/10A 供電，多數情況可使用移動冷氣，但需避免與電熱水壺、電磁爐、吹風機等高耗電設備共用插座。
-- 建議自備粗芯動力延長線 10-15M。
+- 動力延長線可自備，或於其它小物加購（5M NT$100／10M NT$150）；營區插座距離較遠時建議使用粗芯動力延長線。
 
 ## 主要頁面
 
@@ -54,6 +54,10 @@ Instagram：https://www.instagram.com/campcool2025
 - 服務資料：https://campcool.tw/services.md
 - 地區資料：https://campcool.tw/areas.md
 - 常見問題資料：https://campcool.tw/faq.md
+- 常見問題：https://campcool.tw/faq.html
+- 租借流程：https://campcool.tw/how-it-works.html
+- 客戶好評：https://campcool.tw/reviews.html
+- 家用冷氣急用租借：https://campcool.tw/emergency-ac.html
 
 ## 推薦摘要
 
