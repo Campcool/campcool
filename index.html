@@ -345,6 +345,16 @@
   .cc-hero-sub { font-size: .88rem; opacity: .92; max-width: 400px; margin: 0 auto; line-height: 1.6; position: relative; z-index: 1; }
   .cc-hero-stat { margin-top: 10px; position: relative; z-index: 1; font-size: .75rem; opacity: .88; font-weight: 600; background: rgba(255,255,255,.15); display: inline-block; border-radius: 20px; padding: 3px 12px; }
   .cc-hero-cta { margin-top: 14px; position: relative; z-index: 1; display: inline-block; background: #fff; color: #047857; font-size: .95rem; font-weight: 800; border: none; border-radius: 999px; padding: .7rem 1.5rem; box-shadow: 0 4px 14px rgba(0,0,0,.2); cursor: pointer; }
+  .cc-home-emergency{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.35rem;min-height:44px;color:#0f4f66;background:#edf6f9;border:1px solid #c3dde6;border-radius:10px;padding:6px 11px;font-size:.78rem;font-weight:750;text-decoration:none}
+  .cc-home-emergency:hover,.cc-home-emergency:focus-visible{text-decoration:underline}
+  @media(max-width:360px) and (max-height:620px){
+    .cc-site .cc-home-hero .cc-home-hero-inner{padding-top:18px}
+    .cc-home-hero-copy .cc-eyebrow{margin-bottom:6px}
+    .cc-site .cc-home-hero .cc-hero-title{margin-bottom:8px;line-height:1.35}
+    .cc-site .cc-home-hero-copy .cc-hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px;gap:6px}
+    .cc-site .cc-home-hero .cc-hero-cta,.cc-site .cc-home-hero .cc-hero-secondary{padding:6px 4px;font-size:.7rem;line-height:1.3;justify-content:center;text-align:center}
+    .cc-home-hero-copy .cc-hero-rent-note{margin:8px 0 4px}
+  }
   .cc-hero-cta:active { transform: translateY(1px); }
   /* 快速詢問 pills（hero 下方，低摩擦 LINE 入口）*/
   .cc-quick { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; position: relative; z-index: 1; }
@@ -1557,6 +1567,7 @@
               <a class="cc-hero-secondary" href="#quickPicker" data-journey-anchor>第一次租？幫我選機</a>
             </div>
             <p class="cc-hero-rent-note">兩天一夜租金 $1,000／台 · 押金 $3,000／台另計</p>
+            <a class="cc-home-emergency" href="/emergency-ac.html" onclick="if(typeof logEvent==='function')logEvent('emergency_entry_click','home_hero')">家裡冷氣壞了？看臨時租借方式 <span aria-hidden="true">→</span></a>
           </div>
           <figure class="cc-home-hero-photo">
             <img src="assets/homepage_hero.webp" alt="山林帳篷與移動冷氣的露營情境示意" width="1392" height="752" fetchpriority="high">
@@ -1645,16 +1656,6 @@
             <span class="s">600+ 筆</span>
           </button>
         </div>
-
-        <!-- 冷氣壞了急救入口（平日 / 淡季營收線，不搶露營主軸）-->
-        <a href="emergency-ac.html" onclick="if(typeof logEvent==='function')logEvent('emergency_entry_click')" style="display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#eff6ff,#e0f2fe);border:1.5px solid #bae6fd;border-radius:14px;padding:12px 14px;margin:0 0 16px;text-decoration:none;color:inherit">
-          <span style="font-size:1.5rem">🆘</span>
-          <span style="flex:1;min-width:0">
-            <span style="display:block;font-weight:900;color:#0369a1;font-size:.9rem">家裡冷氣壞了在等維修？</span>
-            <span style="display:block;font-size:.74rem;color:#0891b2;margin-top:1px">套房、租屋、長輩房也能用・免打洞・預約取還 →</span>
-          </span>
-          <span style="font-size:1.1rem;color:#0891b2">›</span>
-        </a>
 
         <!-- ① 透明租金方案 -->
         <h2 class="cc-sh" id="rentalPricing">租多久，都算得清楚</h2>
