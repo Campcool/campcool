@@ -127,7 +127,7 @@
         "name": "10A 電源夠用嗎？會跳電嗎？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "夠用。冷氣（3.9A）+ 冰箱（0.4A）+ 燈（0.2A）+ 手機（0.3A）合計約 4.8A，離 10A 上限還有很大空間。只要不同時使用電熱水壺（8A）或電磁爐就不會跳電。"
+          "text": "不一定。10A 不代表不會跳電。以 JUZ-400 加上移動冰箱、燈光及手機充電為例，合計約 4.8A，僅是單一營位的設備估算，不含共用迴路的其他負載。訂位前先向營區確認：是否允許用冷氣、營位用電上限，以及是否與其他營位共用迴路。"
         }
       },
       {
@@ -335,7 +335,7 @@
     <p><strong>BTU（British Thermal Unit，英熱單位）</strong>是冷氣製冷能力的計量單位。數值越高，每小時能移除的熱量越多，製冷效果越強。</p>
     <p>一般家用冷氣動輒 8,000～12,000 BTU，但露營冷氣受限於三個關鍵條件：</p>
     <ul>
-      <li>🔌 <strong>電源限制</strong>：營區通常只提供 110V / 10A（約 1,100W）</li>
+      <li>🔌 <strong>電源限制</strong>：各營區配置不同，須確認營位上限及實際可用電量</li>
       <li>⚖️ <strong>重量限制</strong>：需要人力搬運，不能太笨重</li>
       <li>💧 <strong>排水限制</strong>：帳篷內沒有排水管線</li>
     </ul>
@@ -405,10 +405,10 @@
   <!-- 3. 10A 夠用嗎 -->
   <div class="section s3" id="power-safety">
     <h2><span class="sec-no">⚡</span>10A 電源夠用嗎？會不會跳電？</h2>
-    <p>台灣大多數露營區提供 <strong>110V / 10A</strong>，最大可用功率約 <strong>1,100W</strong>。以下是一個典型帳篷的用電配置：</p>
+    <p>不一定。10A 不代表不會跳電。以 JUZ-400 加上移動冰箱、燈光及手機充電為例，合計約 4.8A，僅是單一營位的設備估算，不含共用迴路的其他負載。訂位前先向營區確認：是否允許用冷氣、營位用電上限，以及是否與其他營位共用迴路。 下表用 110V 粗估，不當作可用容量。</p>
 
     <div class="btu-visual">
-      <p style="font-size:17px;color:#6b7280;margin-bottom:12px">📊 典型帳篷用電分配（10A 電源）</p>
+      <p style="font-size:17px;color:#6b7280;margin-bottom:12px">📊 單組設備用電示例（以 110V 粗估）</p>
       <div class="btu-row">
         <div class="btu-label">移動冷氣</div>
         <div class="btu-bar-wrap">
@@ -437,20 +437,19 @@
       <div class="btu-row">
         <div class="btu-label" style="color:#047857;font-weight:800">合計</div>
         <div class="btu-bar-wrap">
-          <div class="btu-bar" style="width:48%;background:linear-gradient(90deg,#059669,#047857)">約 520W（4.8A）✅ 安全</div>
+          <div class="btu-bar" style="width:48%;background:linear-gradient(90deg,#059669,#047857)">約 520W（約 4.8A，估算）</div>
         </div>
       </div>
     </div>
 
     <div class="info-box">
-      <strong>✅ 結論：10A 完全夠用，冷氣 + 冰箱 + 燈光 + 手機都沒問題</strong>
-      <p>合計約 4.8A，離 10A 上限還有超過一半的空間。</p>
+      <strong>怎麼判斷夠不夠？先確認整條迴路</strong>
+      <p>除了自己帶的設備，共用迴路還要考慮其他營位的用電。實際請查設備銘牌，並以營方告知的用電上限為準。</p>
     </div>
 
     <div class="info-box warning">
-      <strong>⚠️ 這樣做才會跳電</strong>
-      <p>冷氣（3.9A）+ <strong>電熱水壺（約 8A）</strong>= 11.9A → 超標跳電！<br>
-      使用電熱水壺、電磁爐時，請先暫時關掉冷氣。</p>
+      <strong>⚠️ 避免在同一迴路同時使用高耗電電器</strong>
+      <p>例如冷氣約 3.9A，加上約 8A 的電熱水壺就約 11.9A，已高於 10A。即使不使用電熱水壺，其他共用負載仍可能造成跳電。</p>
     </div>
   </div>
 
@@ -520,7 +519,7 @@
         </div>
         <div style="display:flex;gap:10px">
           <span style="color:#059669;font-weight:700;flex-shrink:0">②</span>
-          <span><strong>營區電源安培數</strong>：確認 10A 還是 15A，並計算同時使用的電器</span>
+          <span><strong>營區電源安培數</strong>：確認是否允許冷氣、營位用電上限及是否共用迴路，再合計同時使用的設備</span>
         </div>
         <div style="display:flex;gap:10px">
           <span style="color:#059669;font-weight:700;flex-shrink:0">③</span>
